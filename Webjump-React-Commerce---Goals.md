@@ -22,7 +22,6 @@
 
 ## Technologies:
 
-* [Yarn](https://yarnpkg.com/pt-BR/)
 * [Webpack](https://webpack.js.org/)
 * [Babel](https://babeljs.io/)
 * [ES2015+](http://es6-features.org)
